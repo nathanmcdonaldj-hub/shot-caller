@@ -1,0 +1,11 @@
+{
+  "name": "shot-caller",
+  "version": "0.1.0",
+  "description": "Stretch your Claude usage limits without lowering quality: the chat calls the shots and hands each big piece of work to the cheapest model and effort level that can do it well, then checks the result.",
+  "author": {
+    "name": "nathanmcdonaldj-hub"
+  },
+  "repository": "https://github.com/nathanmcdonaldj-hub/shot-caller",
+  "license": "MIT",
+  "keywords": ["usage-limits", "model-routing", "subagents", "fable", "opus", "sonnet", "haiku", "cost"]
+}

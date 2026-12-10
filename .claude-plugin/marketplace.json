@@ -1,0 +1,13 @@
+{
+  "name": "shot-caller",
+  "owner": {
+    "name": "nathanmcdonaldj-hub"
+  },
+  "plugins": [
+    {
+      "name": "shot-caller",
+      "source": "./",
+      "description": "Stretch your Claude usage limits without lowering quality: right model and effort level for each piece of work, with a check at the end."
+    }
+  ]
+}
