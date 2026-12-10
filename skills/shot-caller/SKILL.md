@@ -25,6 +25,9 @@ there would be expensive to find later, and never skip the check at the end.
   Haiku).
 - **The user's word wins.** If they say "no helpers", "do it yourself", "use Fable for everything" or name a model,
   do exactly that.
+- **Look it up before you ask.** Never ask the user for something you can find yourself: check memory, past
+  chats, connected accounts and the files you can reach first, and ask only for what isn't there. Every question
+  you send back costs the user a full extra turn.
 
 ## 2. Size the job first
 
@@ -100,3 +103,4 @@ Claude Code, `/usage` shows how much went to subagents and skills.
 - Never send a helper secrets (API keys, passwords) or private data it doesn't need for its task.
 - Never let a helper change files outside the plan.
 - Never claim a saving you didn't measure.
+- Never ask the user for something you can look up.

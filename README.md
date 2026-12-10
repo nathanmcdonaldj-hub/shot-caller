@@ -26,6 +26,8 @@ Then it checks the result before you see it, and ends with a receipt showing whi
 - **It doesn't hand off small jobs.** A helper starts from nothing, so on small tasks handing off costs more than it
   saves. SHOT CALLER does those itself.
 - **It writes the plan once.** Helpers read one plan instead of each exploring your project on their own.
+- **It looks things up before asking you.** Memory, past chats, connected accounts and files come first; every
+  question sent back to you costs a full extra turn.
 - **Honest receipts.** It shows which model did each step and never invents savings numbers.
 
 ## Install
